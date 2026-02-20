@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .gold-glow {
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .gold-glow:hover {
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+    border-color: #D4AF37;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(to right, #D4AF37, #FDE68A, #D4AF37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
